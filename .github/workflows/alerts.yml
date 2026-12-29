@@ -29,3 +29,5 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run alerts
+      - name: Keep Render web service warm
+        run: curl -fsS --max-time 60 https://gameprice-76ay.onrender.com/robots.txt > /dev/null || true
