@@ -10,6 +10,7 @@
 </p>
 
 <p align="center">
+  <a href="https://gameprice-76ay.onrender.com">Live site</a> ·
   <a href="#local-setup">Run locally</a> ·
   <a href="docs/deployment.md">Deploy</a> ·
   <a href="docs/publish-prompt.txt">AI publishing prompt</a> ·
