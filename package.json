@@ -1,0 +1,53 @@
+{
+  "name": "gameprice",
+  "description": "PC game price comparison, NPR estimates, wishlists and price alerts for Nepal.",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --webpack",
+    "build": "next build --webpack",
+    "start": "next start",
+    "db:local": "tsx scripts/local.ts",
+    "migrate": "tsx scripts/migrate.ts",
+    "precheck": "next typegen",
+    "check": "tsc --noEmit",
+    "lint": "eslint . --max-warnings 0",
+    "format:check": "prettier --check app lib scripts tests .github *.mjs *.ts package.json",
+    "test": "tsx --test tests/*.test.ts",
+    "alerts": "tsx scripts/alerts.ts",
+    "worker": "tsx scripts/alerts.ts --worker",
+    "verify": "tsx scripts/verify.ts",
+    "benchmark": "tsx scripts/benchmark.ts",
+    "test:db": "tsx --test tests/postgres.integration.ts",
+    "test:e2e": "playwright test"
+  },
+  "engines": {
+    "node": ">=22.14"
+  },
+  "dependencies": {
+    "@fontsource-variable/geist": "^6.0.1",
+    "@fontsource-variable/space-grotesk": "^6.0.1",
+    "@next/env": "^16.5.3",
+    "lucide-react": "^1.96.0",
+    "next": "^16.5.3",
+    "pg": "^8.23.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sharp": "^0.35.6",
+    "tsx": "^4.23.16",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^22.20.8",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "embedded-postgres": "^18.7.0-beta.19",
+    "eslint": "^10.17.0",
+    "eslint-config-next": "^16.5.3",
+    "prettier": "^3.10.3",
+    "typescript": "^5.9.3"
+  }
+}

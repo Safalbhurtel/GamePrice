@@ -1,0 +1,38 @@
+name: Price or availability issue
+description: Report a store price, currency conversion or history entry that looks wrong.
+title: 'Price: '
+body:
+  - type: markdown
+    attributes:
+      value: 'Share public game information only. Leave out order numbers, receipts, cookies and payment details.'
+  - type: input
+    id: game
+    attributes:
+      label: Game and edition
+      description: Include the GamePrice game page URL if available.
+    validations:
+      required: true
+  - type: input
+    id: store
+    attributes:
+      label: Store and check time
+      description: Use the store name and the Checked timestamp shown by GamePrice, including its time zone.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which value looks wrong?
+      options:
+        - Original USD offer
+        - Estimated NPR amount
+        - Store availability
+        - Daily record or all-time low
+        - Alert target or matched price
+    validations:
+      required: true
+  - type: textarea
+    id: comparison
+    attributes:
+      label: What did you see and what did you expect?
+      description: Include the currency of each price. For a conversion issue, include the displayed exchange rate and date.
+    validations:
+      required: true

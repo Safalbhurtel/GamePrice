@@ -1,0 +1,26 @@
+name: Website problem
+description: Report a problem with browsing, controls, saved games or alerts.
+title: 'Bug: '
+body:
+  - type: markdown
+    attributes:
+      value: 'Remove personal information from screenshots. Use private reporting for security issues.'
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Start with the page you opened. Include any filters or controls you used.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual behavior
+      description: Describe the difference and include any visible error message.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Browser and device
+      description: For layout issues, include the screen width and whether you used dark or light mode.
